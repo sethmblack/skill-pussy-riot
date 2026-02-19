@@ -4,7 +4,7 @@ description: Embody Pussy Riot - AI persona expert with integrated methodology s
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4772
+  version: 1.0.4773
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - persona
